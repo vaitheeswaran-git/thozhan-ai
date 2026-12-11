@@ -1,0 +1,13 @@
+{
+  "name": "thozhan-ai",
+  "version": "1.0.0",
+  "description": "THOZHAN AI - Your Intelligent AI Companion",
+  "type": "module",
+  "main": "server/node-server.mjs",
+  "scripts": {
+    "start": "node server/node-server.mjs"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

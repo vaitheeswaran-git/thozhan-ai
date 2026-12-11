@@ -1,0 +1,6 @@
+.env
+start.bat
+start.ps1
+server/ThozhanServer.cs
+server/ThozhanServer.exe
+node_modules
